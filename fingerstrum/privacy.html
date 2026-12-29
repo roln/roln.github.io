@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · 隐私政策 - FingerStrum</title>
+  <link rel="icon" href="./assets/icon.png">
+  <style>
+    :root {
+      --bg: #0C0A09;
+      --surface: #181411;
+      --surface-border: #2C241E;
+      --text-main: #FAF5EE;
+      --text-sub: #A89F94;
+      --primary: #F59E0B;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; }
+    body { background-color: var(--bg); color: var(--text-main); line-height: 1.7; }
+    .container { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
+    header { padding: 20px 0; border-bottom: 1px solid var(--surface-border); margin-bottom: 36px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; color: #fff; text-decoration: none; font-size: 1.15rem; }
+    .logo img { width: 32px; height: 32px; border-radius: 8px; }
+    .back { color: var(--primary); text-decoration: none; font-size: 0.95rem; }
+    .content { background: var(--surface); border: 1px solid var(--surface-border); border-radius: 16px; padding: 36px; }
+    h1 { font-size: 2.0rem; margin-bottom: 4px; color: #FFFFFF; font-weight: 800; }
+    .h1-cn { font-size: 1.15rem; color: #FCD34D; margin-bottom: 16px; font-weight: 600; }
+    .meta { color: var(--text-sub); font-size: 0.88rem; margin-bottom: 28px; border-bottom: 1px solid var(--surface-border); padding-bottom: 16px; }
+    h2 { font-size: 1.25rem; margin: 28px 0 4px; color: #FFFFFF; font-weight: 700; }
+    h3.h2-cn { font-size: 0.98rem; margin-bottom: 12px; color: #FBBF24; font-weight: 500; }
+    p.en { margin-bottom: 6px; color: #F5F5F4; font-size: 0.97rem; }
+    p.cn { margin-bottom: 16px; color: var(--text-sub); font-size: 0.90rem; }
+    ul { margin-left: 20px; margin-bottom: 18px; }
+    li { margin-bottom: 14px; font-size: 0.95rem; color: #F5F5F4; }
+    li .cn-sub { display: block; color: var(--text-sub); font-size: 0.88rem; margin-top: 4px; }
+    .highlight { background: rgba(245, 158, 11, 0.12); border-left: 4px solid var(--primary); padding: 18px; border-radius: 0 8px 8px 0; margin: 24px 0; }
+    .highlight p.en { margin-bottom: 6px; font-weight: 600; color: #FFFFFF; }
+    .highlight p.cn { margin-bottom: 0; color: #FDE68A; }
+    footer { text-align: center; margin-top: 40px; color: var(--text-sub); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="nav">
+        <a href="./index.html" class="logo">
+          <img src="./assets/icon.png" alt="FingerStrum icon">
+          <span>FingerStrum</span>
+        </a>
+        <a href="./index.html" class="back">← Home · 首页</a>
+      </div>
+    </header>
+
+    <div class="content">
+      <h1>FingerStrum Privacy Policy</h1>
+      <div class="h1-cn">FingerStrum（指弦吉他）隐私政策</div>
+      <div class="meta">
+        Last Updated: December 29, 2026 | Effective Date: December 29, 2026<br>
+        更新日期：2026年12月29日 | 生效日期：2026年12月29日
+      </div>
+
+      <div class="highlight">
+        <p class="en"><strong>Core Commitment:</strong> FingerStrum runs 100% locally on your device. We collect no personal data, require no user accounts, include zero advertising or third-party analytics SDKs, and upload nothing to external servers. In-app purchases and restorations are processed exclusively by Apple StoreKit.</p>
+        <p class="cn"><strong>核心承诺：</strong> FingerStrum 完全在您的设备本地离线运行。我们不收集任何个人数据、不设账号系统、不接入任何广告或第三方统计追踪 SDK，也不会向外部服务器上传任何信息。应用内购买及恢复购买均由 Apple StoreKit 安全处理。</p>
+      </div>
+
+      <h2>1. Data Not Collected</h2>
+      <h3 class="h2-cn">一、零数据收集说明</h3>
+      <p class="en">FingerStrum does not collect, store on servers, or share any personal information, identifiers, usage analytics, crash telemetry, or location data.</p>
+      <p class="cn">FingerStrum 不会收集、上传或在任何服务器上存储您的个人信息、设备标识符、使用分析数据、位置数据或联系信息。</p>
+
+      <h2>2. On-Device Data Storage</h2>
+      <h3 class="h2-cn">二、本地设备存储</h3>
+      <ul>
+        <li>
+          <strong>Instrument Preferences &amp; Custom Chords:</strong> Settings such as selected skin, chord banks, BPM, capo, transpose, language, and UI layout remain solely in your device's local UserDefaults sandbox.
+          <span class="cn-sub"><strong>乐器偏好与自定义和弦：</strong> 皮肤选择、和弦库、速度、变调夹、移调、语言及界面布局偏好仅保存在设备本地沙盒的 UserDefaults 中。</span>
+        </li>
+        <li>
+          <strong>Imported SoundFonts &amp; WAV Recordings:</strong> Any `.sf2` SoundFont files you choose to import or internal `.wav` performances you record stay strictly inside the app's local Documents directory until you delete or export them yourself.
+          <span class="cn-sub"><strong>导入音色与 WAV 录音：</strong> 您导入的 `.sf2` 音色文件及内部录制的 `.wav` 音频均仅存于应用本地沙盒目录中，由您完全掌控分享或删除。</span>
+        </li>
+        <li>
+          <strong>In-App Purchases:</strong> Lifetime Pro unlock verification and purchase restoration are handled locally through Apple StoreKit 2 and your Apple Account without sharing payment details with us.
+          <span class="cn-sub"><strong>应用内购买：</strong> 永久专业版解锁与恢复购买由 Apple StoreKit 2 与 App Store 在本地验证完成，开发者不会接触任何支付凭据。</span>
+        </li>
+      </ul>
+
+      <h2>3. Contact</h2>
+      <h3 class="h2-cn">三、联系方式</h3>
+      <p class="en">If you have any questions about this Privacy Policy, please contact us at <a href="mailto:matehubnet@outlook.com" style="color: var(--primary);">matehubnet@outlook.com</a>.</p>
+      <p class="cn">如对本隐私政策有任何疑问，请通过邮件联系我们：<a href="mailto:matehubnet@outlook.com" style="color: var(--primary);">matehubnet@outlook.com</a>。</p>
+    </div>
+
+    <footer>
+      <p>© 2026 MateHub Studio · FingerStrum</p>
+    </footer>
+  </div>
+</body>
+</html>

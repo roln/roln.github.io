@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FingerStrum — Play Guitar Anywhere</title>
+  <meta name="description" content="FingerStrum is an offline-first touch guitar studio for iPhone and iPad with 6 responsive strings, Chord Pad/Wheel, Solo mode, Follow-Along song charts, Loop Station, WAV recorder, and CoreMIDI output.">
+  <link rel="canonical" href="https://roln.github.io/fingerstrum/">
+  <link rel="icon" href="./assets/icon.png">
+  <style>
+    :root {
+      --bg: #0C0A09;
+      --surface: #181411;
+      --border: #2C241E;
+      --text: #FAF5EE;
+      --muted: #A89F94;
+      --accent: #F59E0B;
+      --accent2: #10B981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif; }
+    body { background: radial-gradient(circle at top right, #23180F 0%, var(--bg) 55%); color: var(--text); line-height: 1.65; }
+    .container { max-width: 920px; margin: 0 auto; padding: 36px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 40px; }
+    .brand { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; font-weight: 800; font-size: 1.2rem; }
+    .brand img { width: 38px; height: 38px; border-radius: 9px; }
+    nav { display: flex; gap: 20px; }
+    nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    nav a:hover { color: var(--accent); }
+    .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 36px; margin-bottom: 28px; }
+    h1 { font-size: 2.3rem; line-height: 1.15; margin-bottom: 12px; }
+    .tagline { color: var(--muted); font-size: 1.05rem; margin-bottom: 20px; max-width: 680px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge { padding: 6px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; background: rgba(245, 158, 11, 0.14); color: var(--accent); border: 1px solid rgba(245, 158, 11, 0.35); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-bottom: 32px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+    .card h2 { font-size: 1.05rem; margin-bottom: 6px; color: #fff; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding-top: 24px; border-top: 1px solid var(--border); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html">
+        <img src="./assets/icon.png" alt="FingerStrum icon">
+        <span>FingerStrum</span>
+      </a>
+      <nav>
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Play expressive guitar anywhere on iPhone &amp; iPad.</h1>
+      <p class="tagline">FingerStrum pairs 6 low-latency SoundFont guitar strings with an ergonomic 8-slot Chord Pad &amp; Neon Wheel, Solo scale mode, step-by-step Follow-Along song charts, built-in Accompaniment Grooves, Loop Station, WAV bounce, and CoreMIDI output — completely offline with zero ads.</p>
+      <div class="badges">
+        <span class="badge">Offline Audio Engine</span>
+        <span class="badge">Zero Ads &amp; Zero Tracking</span>
+        <span class="badge">No Account Required</span>
+        <span class="badge">One-Time Lifetime Pro</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Chord, Solo &amp; Follow Modes</h2>
+        <p>Switch cleanly between 8-chord accompaniment, expressive solo lead scales, and synchronized Follow-Along charts with real-time fret &amp; string guidance.</p>
+      </div>
+      <div class="card">
+        <h2>Grid Pad or Neon Wheel</h2>
+        <p>Ergonomic touch-and-release chord pad or glowing circular wheel — configurable to top-left or bottom-left and mirrored for left-handed players.</p>
+      </div>
+      <div class="card">
+        <h2>Accompaniment, Looper &amp; WAV</h2>
+        <p>8 rhythmic grooves with independent accompaniment &amp; drum controls, multi-layer loop station, custom .sf2 SoundFont import, and internal WAV export.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 MateHub Studio · <a href="./privacy.html">Privacy Policy</a> · <a href="./support.html">Support</a> · <a href="mailto:matehubnet@outlook.com">matehubnet@outlook.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
